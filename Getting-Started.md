@@ -38,4 +38,3 @@ noiseMaker.doWork();
 
 ```
 
-As you can see add class to the system and then inject it to another class or instantiate it are easy work. 
