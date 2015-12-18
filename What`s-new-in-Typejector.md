@@ -1,8 +1,6 @@
 # Typejector 0.3
 
-***
-
-## Introduce own test engine
+### Introduce own test engine
 
 For full own integration **Typejector** provide own test engine with default **Mocha** implementation.
 
@@ -18,7 +16,7 @@ To start using it just add extra annotation to your code and enjoy it!
 
 *[More about it]()*
 
-## More annotation and features
+### More annotation and features
 
 In new version **Typejector** introduce several annotation
 
